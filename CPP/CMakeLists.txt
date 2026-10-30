@@ -15,6 +15,8 @@ qt_add_executable(Chess
   chess.cpp
 )
 
+add_subdirectory(pieces)
+
 target_link_libraries(Chess PRIVATE Qt6::Widgets)
 
 set_target_properties(Chess PROPERTIES

@@ -1,4 +1,5 @@
 #include "chess.hpp"
+#include "Piece.hpp"
 #include <iostream>
 
 int main() {
