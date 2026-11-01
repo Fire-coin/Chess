@@ -13,6 +13,7 @@ qt_standard_project_setup()
 
 qt_add_executable(Chess
   chess.cpp
+  ChessBoard.cpp
 )
 
 add_subdirectory(pieces)

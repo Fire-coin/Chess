@@ -1,9 +1,15 @@
-#include "chess.hpp"
 #include "Piece.hpp"
+#include "ChessBoard.hpp"
 #include <iostream>
+#include <QApplication>
 
-int main() {
+int main(int argc, char* argv[]) {
   std::cout << "Hello from chess!\n";
 
-  return 0;
+  QApplication app(argc, argv);
+  
+  ChessBoard* board = new ChessBoard();
+  board->show();
+
+  return app.exec();
 }
