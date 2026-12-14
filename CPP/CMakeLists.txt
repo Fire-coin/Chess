@@ -16,6 +16,11 @@ qt_add_executable(Chess
   ChessBoard.cpp
 )
 
+target_include_directories(Chess
+  PRIVATE
+  pieces/lib
+)
+
 add_subdirectory(pieces)
 
 target_link_libraries(Chess PRIVATE Qt6::Widgets)

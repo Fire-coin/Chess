@@ -1,8 +1,19 @@
 #include "ChessBoard.hpp"
+#include "Rook.hpp"
+#include "Bishop.hpp"
+#include "Knight.hpp"
+#include "Queen.hpp"
+#include "King.hpp"
+#include "Pawn.hpp"
 #include <QPainter>
 #include <QColor>
 
-ChessBoard::ChessBoard(QWidget* parent) : QWidget(parent) {}
+
+
+ChessBoard::ChessBoard(QWidget* parent) : QWidget(parent) {
+  /* Chessboard will be labeled starting at (1, 1) starting at bottom left square */
+  Rook* rook1 = new Rook({1,1});
+}
 
 void ChessBoard::paintEvent(QPaintEvent*) {
   

@@ -1,8 +1,10 @@
 #ifndef CHESS_HPP
 #define CHESS_HPP
 
+#include "Piece.hpp"
 #include <QWidget>
 #include <QPaintEvent>
+#include <vector>
 
 class ChessBoard : public QWidget {
   Q_OBJECT
@@ -13,6 +15,9 @@ class ChessBoard : public QWidget {
     ~ChessBoard(){};
 
     void paintEvent(QPaintEvent*);
+
+    std::vector<Piece*> m_pieces;
+
 };
 
 #endif
